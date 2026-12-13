@@ -3,7 +3,7 @@
 
 package:
   name: r-runner
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: faff9f5958ed5f7a71ecfe159d04b5608998a6651b66ea6f595b7612b5555435
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
